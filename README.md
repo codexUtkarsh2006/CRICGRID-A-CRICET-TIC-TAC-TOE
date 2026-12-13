@@ -246,7 +246,8 @@ npm run build
 - User Experience
 
 [GitHub](https://github.com/codexUtkarsh2006)
-
+|
+[LinkedIn](www.linkedin.com/in/utkarsh-dev04)
 ---
 
 ## 📊 Project Highlights
